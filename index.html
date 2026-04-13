@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>하이원 리조트</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="img/house-door-fill.svg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body>
+
+  <header id="header">
+    <div class="container_wrap" id="navbar">
+      <h1 class="logo"><a href="#" class="ir_pm">하이원</a></h1>
+      <div class="menu">
+        <button class="menu_button">
+          <span class="ir_pm">메뉴열기</span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav>
+          <h2 class="blind">주메뉴영역</h2>
+          <ul class="gnb">
+            <li><a class="gnb_link" href="#">호텔/콘도 소개</a></li>
+            <li><a class="gnb_link" href="#">객실</a></li>
+            <li><a class="gnb_link" href="#">식음업장</a></li>
+            <li><a class="gnb_link" href="#">컨벤션/연회장</a></li>
+            <li><a class="gnb_link" href="#">부대시설</a></li>
+            <li><a class="gnb_link" href="#">이용안내</a></li>
+            <li><a class="gnb_link" href="#">웨딩/가족연</a></li>
+          </ul>
+          <div class="megamenu_bg"></div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="main_wrap">
+      <h2 class="blind">visual section</h2>
+      <div class="visual_wrap">
+        <div class="title_visual">
+          <p>당신이 찾는 바로 그곳,</p>
+          <span>하이원 호텔&콘도</span>
+        </div>
+        <div class="main_booking">
+          <div class="booking_wrap">
+            <div class="booking_place">
+              <label for="ex_input">예약장소</label>
+              <input type="text" list="booking_place" id="ex_input" placeholder="예약장소 선택하기">
+                <datalist id="booking_place">
+                  <option value="하이원 그랜드호텔(메인타워)"></option>
+                  <option value="하이원 그랜드호텔(컨벤션타워)"></option>
+                  <option value="하이원 팰리스호텔"></option>
+                  <option value="마운틴 콘도"></option>
+                  <option value="마운틴 PLUS 콘도"></option>
+                  <option value="밸리 콘도"></option>
+                  <option value="힐 콘도"></option>
+                </datalist>
+              <i class="bi bi-chevron-right"></i>
+            </div>
+            <div class="booking_checkin">
+              <label for="date_start">체크인 날짜</label>
+              <input type="date" name="2026-03-23" id="date_start"><i class="bi bi-calendar-plus"></i>
+            </div>
+            <div class="booking_checkout">
+              <label for="date_end">체크아웃 날짜</label>
+              <input type="date" name="2026-04-12" id="date_end"><i class="bi bi-calendar-plus"></i>
+            </div>
+          </div>
+          <div class="shortcut_button">
+            <div class="short_book">
+              <a href="#"><i class="bi bi-clock"></i> 바로 예약하기</a>
+            </div>
+            <div class="short_check">
+              <a href="#">자세히 보기 <i class="bi bi-plus"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="visual_slide_wrap swiper">
+        <div class="visual_slide swiper-wrapper">
+          <div class="visual_image swiper-slide"></div>
+          <div class="visual_image swiper-slide"></div>
+          <div class="visual_image swiper-slide"></div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <section class="rooms_slide_wrap">
+      <h2 class="blind">slide section</h2>
+      <div class="title_rooms_slide">
+        <p>그랜드 호텔</p>
+        <h3>객실 미리보기</h3>
+      </div>
+      <div class="all_rooms_slide swiper" data-aos="fade-up">
+        <div class="rooms_slide swiper-wrapper">
+          <div class="rooms_image swiper-slide">
+            <div class="room_slide_info">
+              <h4>슈페리어 베스트슬립 트리플</h4>
+              <p>객실타입: 트리플 | 기준인원: 3명</p>
+              <a href="#">자세히 보기</a>
+            </div>
+          </div>
+          <div class="rooms_image swiper-slide">
+            <div class="room_slide_info">
+              <h4>슈페리어 더블 온돌</h4>
+              <p>객실타입: 더블/온돌 | 기준인원: 2명</p>
+              <a href="#">자세히 보기</a>
+            </div>
+          </div>
+          <div class="rooms_image swiper-slide">
+            <div class="room_slide_info">
+              <h4>슈페리어 온돌</h4>
+              <p>객실타입: 온돌 | 기준인원: 3명</p>
+              <a href="#">자세히 보기</a>
+            </div>
+          </div>
+          <div class="rooms_image swiper-slide">
+            <div class="room_slide_info">
+              <h4>로얄 스위트</h4>
+              <p>객실타입: 스위트 | 기준인원: 4명</p>
+              <a href="#">자세히 보기</a>
+            </div>
+          </div>
+          <div class="rooms_image swiper-slide">
+            <div class="room_slide_info">
+              <h4>럭셔리 스위트 더블</h4>
+              <p>객실타입: 스위트/더블 | 기준인원: 2명</p>
+              <a href="#">자세히 보기</a>
+            </div>
+          </div>
+          <div class="rooms_image swiper-slide">
+            <div class="room_slide_info">
+              <h4>슈페리어 베스트슬립 트리플</h4>
+              <p>객실타입: 트리플 | 기준인원: 3명</p>
+              <a href="#">자세히 보기</a>
+            </div>
+          </div>
+          <div class="rooms_image swiper-slide">
+            <div class="room_slide_info">
+              <h4>슈페리어 더블 온돌</h4>
+              <p>객실타입: 더블/온돌 | 기준인원: 2명</p>
+              <a href="#">자세히 보기</a>
+            </div>
+          </div>
+          <div class="rooms_image swiper-slide">
+            <div class="room_slide_info">
+              <h4>슈페리어 온돌</h4>
+              <p>객실타입: 온돌 | 기준인원: 3명</p>
+              <a href="#">자세히 보기</a>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+      <a href="#" class="button1">더 보기 <i class="bi bi-plus"></i></a>
+    </section>
+
+    <section class="convenience_wrap">
+      <h2 class="blind">convenience_section</h2>
+      <div class="tab_convenience">
+        <ul class="tab_button twodepth">
+          <li class="active" data-alt="grandtable"><i class="bi bi-cup-hot"></i> 그랜드 테이블</li>
+          <li data-alt="unamjeong"><i class="bi bi-signpost-split-fill"></i> 운암정</li>
+        </ul>
+      </div>
+      <div id="grandtable" class="convenience_container active" data-aos="fade-left">
+        <div class="convenience_div">
+          <div class="title_convenience">
+            <p>가족형 전문 뷔페 레스토랑</p>
+            <h3>그랜드 테이블</h3>
+          </div>
+          <div class="info_convenience">
+            <p>신선한 식재료를 사용한 180여종의 한식, 중식, 일식, 양식의 최고급 메뉴에 조리사의 손맛을 더하는 즉석 코너가 준비된 뷔페 레스토랑으로 고객을 가족처럼 모십니다.</p>
+            <div class="gt_convenience">
+              <div class="gt_img1"></div>
+              <div class="gt_img2"></div>
+              <div class="gt_img3"></div>
+            </div>
+          </div>
+          <div class="swiper grandtable_wrap">
+            <div class="gt_image swiper-wrapper">
+              <div class="gt_img swiper-slide"></div>
+              <div class="gt_img swiper-slide"></div>
+              <div class="gt_img swiper-slide"></div>
+              <div class="gt_img swiper-slide"></div>
+              <div class="gt_img swiper-slide"></div>
+              <div class="gt_background"></div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      <a href="#" class="button2 gt_button">자세히 보기 <i class="bi bi-plus"></i></a>
+      </div>
+      <div id="unamjeong" class="convenience_container" data-aos="fade-left">
+        <div class="convenience_div">
+          <div class="title_convenience">
+            <p>전통미를 한껏 느낄 수 있는</p>
+            <h3>운암정</h3>
+          </div>
+          <div class="info_convenience">
+            <p>고즈넉한 한옥에서 차와 함께 독서, 영상체험, 다례체험과 다양한 전통 놀이 체험을 즐길 수 있는 정원.<br></p>
+            <div class="uj_convenience">
+              <div class="uj_img1"></div>
+              <div class="uj_img2"></div>
+              <div class="uj_img3"></div>
+            </div>
+          </div>
+          <div class="swiper uj_wrap">
+            <div class="uj_image swiper-wrapper">
+              <div class="uj_img swiper-slide"></div>
+              <div class="uj_img swiper-slide"></div>
+              <div class="uj_img swiper-slide"></div>
+              <div class="uj_img swiper-slide"></div>
+              <div class="uj_img swiper-slide"></div>
+              <div class="uj_background"></div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      <a href="#" class="button2 uj_button">자세히 보기 <i class="bi bi-plus"></i></a>
+      </div>
+    </section>
+
+    <section class="event_wrap">
+      <div class="title_event">
+        <h2>이벤트&패키지</h2>
+        <a href="#">더보기</a>
+      </div>
+      <div class="event_list" data-aos="fade-up">
+        <div class="event_1st">
+          <a href="#" class="event_box">
+            <div class="event_1st_image"></div>
+            <em>호텔</em><em>콘도</em>
+            <h3>춘계 카지노 1인 패키지</h3>
+            <p>카지노 이용고객 대상 패키지</p>
+            <span>2026-03-16 ~ 2026-06-30</span>
+          </a>
+        </div>
+        <div class="event_2nd">
+          <a href="#" class="event_box">
+            <div class="event_2nd_image"></div>
+            <em>호텔</em><em>콘도</em>
+            <h3>스크린 속 역사 여행 패키지</h3>
+            <p>하이원에서 만나는 특별한 역사 여행</p>
+            <span>2026-03-10 ~ 2026-03-31</span>
+          </a>
+        </div>
+        <div class="event_3rd">
+          <a href="#" class="event_box">
+            <div class="event_3rd_image"></div>
+            <em>골프</em>
+            <h3>하이원 CG 골프 패키지</h3>
+            <p>가장 높은 곳에서 더 멀리!</p>
+            <span>2026-04-01 ~ 2026-06-30</span>
+          </a>
+        </div>
+      </div>
+      <a href="#" class="button1">더 보기 <i class="bi bi-plus"></i></a>
+    </section>
+
+    <section class="convention_wrap">
+      <h2 class="blind">convention section</h2>
+      <div class="grandhall1" data-aos="fade-right">
+        <div class="title_convention">
+          <p>하이원 그랜드 호텔</p>
+          <h3>컨벤션 홀</h3>
+        </div>
+        <div class="grandhall_1st_image"></div>
+        <div class="highgrandhotel">
+          <div class="title_convention_2">
+            <p>하이원 그랜드 호텔</p>
+            <h3>컨벤션 홀</h3>
+          </div>
+          <div class="info_convention">
+            <p>8m 층고에 22m의 버진로드, 대형 LED스크린, 웅장한 분위기 속 차별화된 고품격 웨딩을 자랑하는 컨벤션홀입니다. <br>탁 트인 층고에 우아한 천장 러너, 풍부한 꽃 장식과 실버웨어, 리얼 캔들을 사용하여 은은하고 자연스러운 연출, 고급스러운 네이비 톤의 색감은 특별한 하루를 위한 가장 완벽한 장소를 선사합니다.</p>
+          </div>
+          <div class="plus_convention">
+            <div class="icon_convention">
+              <i class="bi bi-people-fill"></i>
+              <div class="upper_people">
+                <p>최대 수용 인원</p>
+                <span>730명</span>
+              </div>
+              <i class="bi bi-arrows-fullscreen"></i>
+              <div class="upper_ruler">
+                <p>면적</p>
+                <span>1,764㎡ (534평)</span>
+              </div>
+            </div>
+            <a href="#" class="button2">자세히 보기 <i class="bi bi-plus"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="grandhall2" data-aos="fade-left">
+        <div class="title_convention">
+          <p>하이원 팰리스 호텔</p>
+          <h3>팰리스 볼룸</h3>
+        </div>
+        <div class="grandhall_2nd_image"></div>
+        <div class="highpallace">
+          <div class="title_convention_2">
+            <p>하이원 팰리스 호텔</p>
+            <h3>팰리스 볼룸</h3>
+          </div>
+        <div class="info_convention">
+          <p>팰리스볼룸의 아름다운 돔형 구조는 고귀함과 우아함을 상징하며, 고전적인 아름다움을 자아냅니다. <br>높은 층고와 우아한 샹들리에, 고급스러운 장식은 두 사람의 행복한 순간을 더욱 밝고 빛나게 만들어 드립니다.</p>
+        </div>
+          <div class="plus_convention">
+            <div class="icon_convention">
+              <i class="bi bi-people-fill"></i>
+              <div class="upper_people">
+                <p>최대 수용 인원</p>
+                <span>430명</span>
+              </div>
+              <i class="bi bi-arrows-fullscreen"></i>
+              <div class="upper_ruler">
+                <p>면적</p>
+                <span>1,222㎡ (370평)</span>
+              </div>
+            </div>
+            <a href="#" class="button2">자세히 보기 <i class="bi bi-plus"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter_wrap" data-aos="fade-up">
+      <div class="title_newsletter">
+        <p>하이원 뉴스</p>
+        <h2>하이원 소식지</h2>
+        <span>하이원리조트의 새로운 소식을 가장 먼저 알려드립니다.</span>
+        <a href="#" class="button1">더 보기 <i class="bi bi-plus"></i></a>
+      </div>
+      <div class="list_newsletter">
+        <div class="news_1st">
+          <p>2026. 03. 24.</p>
+          <span>팰리스호텔 진입도로 공사안내</span>
+          <div class="news_image_1st"></div>
+        </div>
+        <div class="news_2nd">
+          <p>2026. 03. 23.</p>
+          <span>문화체육관광부&한국관광공사 주관 우수 웰니스 88선 4회 연속 선정!</span>
+          <div class="news_image_2nd"></div>
+        </div>
+        <div class="news_3rd">
+          <p>2026. 03. 23.</p>
+          <span>26년 3~4월 케이블카 운영안내</span>
+          <div class="news_image_3rd"></div>
+        </div>
+        <a href="#" class="button1">더 보기 <i class="bi bi-plus"></i></a>
+      </div>
+      <div class="newsletter_bg"></div>
+    </section>
+
+    <section class="shortcut_wrap" data-aos="fade-up">
+      <div class="h1_telephone">
+        <a href="tel:01012341234">
+          <h3>대표 전화</h3>
+          <p>하이원 이용에 불편함을 덜어드립니다.</p>
+          <span>1588-7789</span>
+        </a>
+      </div>
+      <div class="h1_sns">
+        <h3>하이원 #SNS</h3>
+        <p>각종 정보를 최신으로 받을 수 있습니다.</p>
+        <div class="list_sns">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-bootstrap-fill"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="h1_weather">
+        <h3>하이원 날씨</h3>
+        <p>2026. 03. 24. 1:48</p>
+        <span>2.4˚C</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer_wrap">
+      <div class="footer_upper">
+        <a href="#" class="logo"></a>
+          <div class="list_sns">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-bootstrap-fill"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      <div class="footer_hr"></div>
+      <div class="foot_sitemap">
+        <div class="sitemap_1">
+          <a href="#">회사소개</a>
+          <a href="#">인재채용</a>
+          <a href="#">이용약관</a>
+          <a href="#">개인정보 처리방침</a>
+          <a href="#">고정형·이동형 영상정보 처리기기 운영관리 방침</a>
+          <a href="#">저작권 보호</a>
+        </div>
+        <div class="sitemap_2">
+          <a href="#">이메일 무단수집 거부</a>
+          <a href="#">PPL/광고 문의</a>
+          <a href="#">전자입찰/공급업체 포털</a>
+          <a href="#">개인위치정보 처리방침</a>
+          <a href="#">위치기반서비스 이용약관</a>
+        </div>
+      </div>
+      <div class="footer_hr"></div>
+        <div class="footer_address">
+          <address>
+            <div class="address_1">
+              <span>하이원 그랜드호텔: 강원특별자치도 정선군 사북읍 하이원길 265</span>
+              <span>하이원 팰리스호텔: 강원특별자치도 정선군 고한읍 고한7길 399</span>
+              <span>대표번호: 1588-7789</span>
+              <span>문의사항: Webmaster@high1.com</span>
+            </div>
+            <div class="address_2">
+              <span>사업자등록번호: 225-81-10770, 225-85-02429</span>
+              <span>신고현황: 통신판매업 신고</span>
+              <span>통신판매업 신고기관명: 강원특별자치도 정선군청</span>
+              <span>대표이사: 이삼걸</span>
+            </div>
+          </address>
+        </div>
+        <div class="family_map">
+          <label for="family_sitemap"></label>
+          <input type="text" list="sitemap_list" id="family_sitemap" placeholder="사이트맵">
+          <datalist id="sitemap_list">
+            <option value="강원랜드"></option>
+            <option value="KLACC"></option>
+            <option value="강원랜드 사회공헌재단"></option>
+            <option value="산림힐링재단"></option>
+          </datalist>
+        </div>
+      <div class="footer_hr"></div>
+      <p class="copyright">copyright(c) 2019 by <em>kangwon land</em>, inc. all rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="text/javascript"></script>
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/jquery-ui-1.10.4.custom.min.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/slide.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script type="text/javascript" src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+  <script type="text/javascript" src="//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  var swiper = new Swiper(".visual_slide_wrap", {
+      loop: true,
+      pagination: {
+        el: ".swiper-pagination",
+        type: "progressbar",
+      },
+      autoplay: {
+        delay: 2000,
+        disableOnInteraction: false,
+      },
+    });
+
+  var swiper = new Swiper(".all_rooms_slide", {
+      slidesPerView: 'auto',
+      spaceBetween: 32,
+      loop: true,
+      pagination: {
+        el: ".swiper-pagination",
+        type: "progressbar",
+      },
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      breakpoints: {
+        768: {
+        slidesPerView: 'auto',
+        centeredSlides: true,
+        spaceBetween: 24,
+          },
+        1024: {
+        slidesPerView: 'auto',
+        centeredSlides: true,
+        spaceBetween: 50,
+          },
+        1440: {
+        slidesPerView: 'auto',
+        centeredSlides: true,
+        spaceBetween: 50,
+         }
+      }
+    });
+
+  var swiper = new Swiper(".grandtable_wrap", {
+      slidesPerView: 1,
+      spaceBetween: 64,
+      pagination: {
+        el: ".swiper-pagination",
+      },
+    });
+
+  var swiper = new Swiper(".uj_wrap", {
+      slidesPerView: 1,
+      spaceBetween: 64,
+      pagination: {
+        el: ".swiper-pagination",
+      },
+    });
+</script>
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>

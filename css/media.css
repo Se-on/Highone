@@ -1,0 +1,2210 @@
+/* -----------------------------------------------------------------------------------------------------768 */
+
+@media (min-width: 768px) {
+
+header .container_wrap{
+  height: 80px;
+}
+
+header .container_wrap .menu .menu_button{
+  width: 60px;
+  height: 60px;
+}
+
+header .container_wrap .menu .menu_button span{
+  position: absolute;
+  width: 40px;
+  height: 6px;
+  left: 0;
+  border-radius: 5px;
+  background-color: #450069;
+  cursor: pointer;
+  z-index: 100;
+  transition: 0.3s;
+  margin-top: 5px;
+}
+
+header .container_wrap .menu{
+  left: 6.771%;
+}
+
+.container-wrap .menu .gnb.active{
+  display: inline-block;
+  margin: 0 auto;
+  font-size: 20px;
+  top: 320px;
+  left: 0;
+  width: 100%;
+  height: 280px;
+  background-color: #0E1726;
+  border-radius: 0px 0px 35px 35px;
+}
+
+header .container_wrap .menu .menu_button span:nth-child(1){top: 0;}
+header .container_wrap .menu .menu_button span:nth-child(2){top: 15px; width: 20px;}
+header .container_wrap .menu .menu_button span:nth-child(3){top: 30px; width: 10px;}
+
+header .container_wrap h1.logo{
+  background: url(../img/highone_logo.svg) no-repeat center/cover;
+  background-color: transparent;
+  margin: 0 auto;
+  width: 140px;
+  height: 50px;
+  overflow: hidden;
+}
+
+.main_wrap .visual_wrap .title_visual{
+  position: absolute;
+  width: 100%;
+  height: 60px;
+  left: 0;
+  top: 480px;
+  color: #333;
+  text-align: center;
+  text-shadow: none;
+  z-index: 11;
+}
+
+.main_wrap .visual_wrap .title_visual p{
+  font-family: 'GMarketSans';
+  font-weight: 200;
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.main_wrap .visual_wrap .title_visual span{
+  font-family: 'GMarketSans';
+  font-size: 64px;
+}
+
+.main_wrap .visual_wrap{margin: 0 auto;}
+
+.main_wrap .visual_wrap .main_booking {
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top: 7px solid #450069;
+  width: 86.588%;
+  border-radius: 4px;
+  z-index: 11;
+}
+
+/* ── 상단 입력 영역 ── */
+.main_wrap .visual_wrap .main_booking .booking_wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  height: 130px;
+  padding: 20px 28px;
+  gap: 0;
+}
+
+.booking_place,
+.booking_checkin,
+.booking_checkout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 4px 0;
+}
+
+/* 장소 섹션만 구분선 + 화살표 레이아웃 */
+.booking_place {
+  position: relative;
+  padding-right: 32px;
+}
+
+.booking_place::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 60%;
+  background: #ddd;
+}
+
+.booking_checkin::after {
+  content: '';
+  position: absolute;
+  right: -15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 60%;
+  background: #ddd;
+}
+
+.booking_checkin,
+.booking_checkout {
+  padding-left: 28px;
+}
+
+.booking_wrap label {
+  font-size: 18px;
+  font-weight: 700;
+  color: #450069;
+  margin: 0;
+  line-height: 1;
+}
+
+.booking_place p,
+.booking_place input[type="text"],
+.booking_checkin input[type="date"],
+.booking_checkout input[type="date"] {
+  font-size: 14px;
+  color: #333;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.booking_place label.ex_input{display:none;}
+
+
+/* 아이콘 */
+.booking_place .bi-chevron-right {
+  position: absolute;
+  right: 14px;
+  bottom: 15%;
+  font-size: 13px;
+  color: #333;
+}
+
+.booking_checkin,
+.booking_checkout {
+  position: relative;
+}
+
+.booking_checkin .bi-calendar-plus,
+.booking_checkout .bi-calendar-plus {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  color: #333;
+  display: none;
+}
+
+input[type="text"] {
+  color: #333;
+  font-size: 13px;
+}
+
+input[type="text"]::placeholder {
+  color: #333;
+  font-size: 13px;
+}
+
+input[type="date"] {
+  color: #333;
+  font-size: 13px;
+}
+
+.shortcut_button {
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+	justify-content: center;
+	align-items: center;
+  margin: 0 auto;
+  padding: 0;
+  width: 100%;
+  height: 60px;
+  top: 120px;
+  font-weight: bold;
+  z-index: 11;
+}
+
+.shortcut_button div{width: 86.588%}
+
+.shortcut_button .short_check a{margin: 0px;}
+
+.shortcut_button div a{
+  width: 100%;
+  height: 60px;
+  margin: 0 auto;
+  padding: 0;
+  border: 1px solid #450069;
+  overflow: hidden;
+}
+
+.short_book a i {
+  color: #f5c518;
+  font-size: 16px;
+}
+
+.short_check a i {
+  font-size: 16px;
+}
+
+.visual_slide_wrap .visual_slide .visual_image:nth-child(1),
+.visual_slide_wrap .visual_slide .visual_image:nth-child(2),
+.visual_slide_wrap .visual_slide .visual_image:nth-child(3){
+  height: 870px;
+}
+
+
+.visual_slide_wrap .swiper-pagination.swiper-pagination-progressbar{
+  position: absolute;
+  top: 863px;
+  z-index: 99;
+}
+
+/* ---------------------------------------- */
+
+.rooms_slide_wrap .title_rooms_slide{
+  margin-top: 150px;
+  text-align: center;
+}
+
+.rooms_slide_wrap .title_rooms_slide p{
+  font-size: 24px;
+}
+
+.rooms_slide_wrap .title_rooms_slide h3{
+  font-size: 36px;
+  width: 210px;
+  margin-bottom: 50px;
+}
+
+.rooms_slide_wrap .all_rooms_slide {
+  width: 100%;
+  height: 460px;
+  margin-top: 30px;
+}
+
+.rooms_slide_wrap .all_rooms_slide{overflow: visible;}
+
+.rooms_slide_wrap .all_rooms_slide .rooms_slide .rooms_image{
+  width: 320px;
+  height: 460px;
+}
+
+.rooms_slide_wrap .all_rooms_slide .rooms_image .room_slide_info{
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  width: 100%;
+  height: 460px;
+  background: linear-gradient(180deg, rgba(0,0,0,0), rgba(17,17,17,0.5));
+  text-align: center;
+  color: #fff;
+}
+
+.rooms_slide_wrap .all_rooms_slide .rooms_image .room_slide_info h4{
+  font-size: 24px;
+  line-height: 120%;
+  font-weight: bold;
+}
+
+.rooms_slide_wrap .all_rooms_slide .rooms_image .room_slide_info p{
+  font-size: 18px;
+  line-height: 120%;
+  margin-top: 5px;
+}
+
+.rooms_slide_wrap .all_rooms_slide .rooms_image .room_slide_info a{
+  display: inline-block;
+  padding: 10px;
+  border: 1px solid #fff;
+  width: 200px;
+  height: 40px;
+  color: #fff;
+  margin-top: 10px;
+  margin-bottom: 50px;
+  position: relative;
+  transition: color 0.35s ease;
+  font-size: 18px;
+}
+
+.rooms_slide_wrap .all_rooms_slide .rooms_image .room_slide_info a:hover{
+  background: linear-gradient(90deg, rgba(0,0,0,0), rgba(17,17,17,0.5));
+}
+
+.rooms_slide_wrap a.button1{
+  margin: 0 auto;
+  margin-top: 60px;
+  width: 320px;
+  height: 60px;
+  font-size: 18px;
+}
+
+.rooms_image.swiper-slide.swiper-slide-active{
+  transform: translateY(-30px);
+}
+
+.rooms_image.swiper-slide.swiper-slide-prev,
+.rooms_image.swiper-slide.swiper-slide-next{
+  transform: translateY(-15px);
+}
+.rooms_slide_wrap .swiper-pagination.swiper-pagination-progressbar{
+  display: none;
+}
+
+/*  */
+
+.convenience_container .convenience_div::after{
+  position: absolute;
+  content: '';
+  width: 100%;
+  height: 372px;
+  background-color: #450069;
+  bottom: 0;
+  left: -6.771%;
+}
+
+.convenience_wrap ul.tab_button.twodepth {
+  display: grid;
+  width: 86.458%;
+  height: 100%;
+  margin: 0 auto;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: minmax(50px, auto);
+  text-align: center;
+  align-items: center;
+  background-color: #450069;
+  border-radius: 5px;
+  column-gap: 2px;
+}
+
+.convenience_wrap .convenience_container{
+  width: 86.458%;
+}
+
+.convenience_wrap .convenience_container .title_convenience p{
+  font-size: 24px;
+  line-height: 120%;
+  color: #450069;
+}
+
+.convenience_wrap .convenience_container .title_convenience h3{
+  display: inline-block;
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 120%;
+  width: 250px;
+  border-bottom: 3px dashed #450069;
+  margin-bottom: 30px;
+}
+
+.convenience_container .info_convenience p{
+  width: 100%;
+  font-size: 18px;
+  line-height: 150%;
+  margin: 0 auto;
+  margin-bottom: 80px;
+}
+
+#unamjeong .info_convenience p{
+  margin-bottom: 105px;
+}
+
+.convenience_container .gt_convenience{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  height: 132px;
+  margin: 0 auto;
+  margin-bottom: 0;
+}
+
+.convenience_container .gt_convenience .gt_img1{
+  background: url(../img/dish1.png) no-repeat center/cover;
+  width: 230px;
+  height: 132px;
+}
+
+.convenience_container .gt_convenience .gt_img2{
+  background: url(../img/dish2.png) no-repeat center/cover;
+  width: 230px;
+  height: 132px;
+}
+
+.convenience_container .gt_convenience .gt_img3{
+  background: url(../img/dish3.png) no-repeat center/cover;
+  width: 230px;
+  height: 132px;
+}
+
+.convenience_container .convenience_div .grandtable_wrap .gt_image{
+  width: 86.458%;
+  min-width: 360px;
+  height: 260px;
+  margin-top: 24px;
+  margin-bottom: 30px;
+}
+
+.convenience_container .uj_convenience{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  height: 132px;
+  margin: 0 auto;
+  margin-bottom: 0;
+}
+
+.convenience_container .convenience_div .uj_wrap{
+  margin: 0 auto;
+  margin-top: 10px;
+}
+
+.convenience_container .convenience_div .uj_wrap .uj_image{
+  width: 86.458%;
+  min-width: 360px;
+  height: 260px;
+  margin-top: 24px;
+  margin-bottom: 30px;
+}
+
+.convenience_container .uj_convenience .uj_img1 {
+  background: url(../img/unamjeong.jpg) no-repeat center/cover;
+  width: 230px;
+  height: 132px;
+}
+
+.convenience_container .uj_convenience .uj_img2 {
+  background: url(../img/unamjeong2.jpg) no-repeat center/cover;
+  width: 230px;
+  height: 132px;
+}
+
+.convenience_container .uj_convenience .uj_img3 {
+  background: url(../img/unamjeong3.jpg) no-repeat bottom/cover;
+  width: 230px;
+  height: 132px;
+}
+
+.convenience_container .uj_image{
+  width: 86.458%;
+  min-width: 360px;
+  height: 260px;
+  margin-top: 24px;
+  margin-bottom: 30px;
+}
+
+.convenience_container a.button2{
+  margin: 0 auto;
+  margin-top: 50px;
+  width: 320px;
+  height: 60px;
+  font-size: 18px;
+}
+
+/* ------------------------------------ */
+
+.event_wrap{margin-top: 150px;}
+
+.event_wrap .title_event h2{
+  display: inline-block;
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 120%;
+  text-align: center;
+  width: 230px;
+  border-bottom: 3px dashed #450069;
+  margin-bottom: 50px;
+}
+
+.event_wrap .event_list{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  width: 86.458%;
+  height: 460px;
+  margin: 0 auto;
+  gap: 24px;
+}
+
+.event_wrap .event_list .event_box{
+  width: 100%;
+  height: 400px;
+  margin-top: 20px;
+  background-color: #fff;
+}
+
+.event_wrap .event_list .event_box>em{
+  border-bottom: transparent;
+  background-color: #333;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 14px;
+  padding: 5px 15px;
+}
+
+.event_wrap .event_list .event_box h3{
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 120%;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.event_wrap .event_list .event_box p{
+  font-size: 18px;
+  line-height: 120%;
+  margin-bottom: 5px;
+}
+
+.event_wrap .event_list .event_box span{
+  font-size: 18px;
+  color: #450069;
+}
+
+.event_wrap .event_list .event_1st,
+.event_wrap .event_list .event_2nd,
+.event_wrap .event_list .event_3rd{
+  width: 86.458%;
+  height: 460px;
+  box-shadow: 0px 2px 4px rgba(17,17,17,0.5);
+  border-bottom: 10px solid #450069;
+}
+
+.event_wrap .event_list .event_box{
+  width: 100%;
+  height: 460px;
+  background-color: #fff;
+}
+
+.event_wrap .event_list .event_1st .event_1st_image{
+  background: url(../img/casino.png) no-repeat center/cover;
+  width: 100%;
+  height: 240px;
+  margin-bottom: 30px;
+}
+
+.event_wrap .event_list .event_2nd .event_2nd_image{
+  background: url(../img/oriental.png) no-repeat center/cover;
+  width: 100%;
+  height: 240px;
+  margin-bottom: 30px;
+}
+
+.event_wrap a.button1{
+  margin: 0 auto;
+  margin-top: 50px;
+  width: 320px;
+  height: 60px;
+  font-size: 18px;
+}
+
+/*  */
+
+.convention_wrap{width: 100%; padding-top: 150px; margin: 0 auto;}
+
+.convention_wrap .grandhall1, .convention_wrap .grandhall2{
+  width: 86.458%;
+  height: 458px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.convention_wrap .grandhall1{
+  margin-bottom: 50px;
+  width: 86.458%;
+}
+.convention_wrap .grandhall2{
+  margin-bottom: 150px;
+  width: 86.458%;
+}
+
+.convention_wrap .grandhall1 .grandhall_1st_image{
+  background: url(../img/grandhall1.png) no-repeat center/cover;
+  width: 33.593%;
+  height: 458px;
+  border: none;
+}
+
+.convention_wrap .grandhall2 .grandhall_2nd_image{
+  background: url(../img/grandhall2.png) no-repeat center/cover;
+  width: 33.593%;
+  height: 458px;
+  border: none;
+}
+
+.convention_wrap .grandhall1 .title_convention,
+.convention_wrap .grandhall2 .title_convention{display: none;}
+
+.convention_wrap .grandhall2{margin-top: 50px;}
+
+.convention_wrap .grandhall1 .highgrandhotel,
+.convention_wrap .grandhall2 .highpallace{
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  justify-content: space-between;
+  align-items: center;
+  width: 66.407%;
+  height: 458px;
+}
+
+.convention_wrap .title_convention_2{display: block;}
+.convention_wrap .grandhall1 .highgrandhotel .title_convention_2 p,
+.convention_wrap .grandhall2 .highpallace .title_convention_2 p{
+  font-size: 18px;
+  line-height: 120%;
+  color: #450069;
+  text-align: left;
+}
+
+.convention_wrap .grandhall1 .highgrandhotel .title_convention_2 h3,
+.convention_wrap .grandhall2 .highpallace .title_convention_2 h3{
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 120%;
+  text-align: left;
+  width: 100%;
+  color: #333;
+}
+
+.convention_wrap .grandhall1 .info_convention p,
+.convention_wrap .grandhall2 .info_convention p{
+  width: 100%;
+  font-size: 16px;
+  line-height: 150%;
+  text-align: left;
+}
+
+.convention_wrap a.button2, .convention_wrap a.button2{
+  margin: 0 auto;
+  margin-top: 30px;
+  width: 50%;
+  height: 60px;
+  border-bottom: 5px solid #450069;
+}
+
+.convention_wrap a.button2:hover, .convention_wrap a.button2:hover{
+  border-bottom: 5px solid #f5c518;
+}
+
+.icon_convention>i, .icon_convention>i{
+  font-size: 36px;
+  color: #450069;
+  margin-right: 15px;
+}
+
+.icon_convention .upper_people p, .icon_convention .upper_ruler p{
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 3px;
+}
+
+.icon_convention .upper_people span, .icon_convention .upper_ruler span{
+  font-size: 18px;
+  font-weight: 300;
+}
+
+/* --- */
+
+
+.newsletter_wrap{
+  position: relative;
+  width: 100%;
+  height: 950px;
+  margin-top: 150px;
+  overflow: hidden;
+  background: none;
+  z-index: 0;
+}
+
+.newsletter_wrap .title_newsletter{
+  position: absolute;
+  width: 86.458%;
+  padding-bottom: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  align-items: flex-start;
+  left: 6.771%;
+  top: 0;
+}
+
+.newsletter_wrap .title_newsletter>p{
+  font-size: 24px;
+  line-height: 120%;
+  color: #450069;
+  text-align: left;
+  margin-top: 60px;
+  padding: 0;
+}
+
+.newsletter_wrap .title_newsletter>h2{
+  font-size: 36px;
+  font-weight: bold;
+  text-align: left;
+  line-height: 120%;
+  width: 220px;
+  margin-bottom: 30px;
+  border-bottom: 3px dashed #450069;
+}
+
+.newsletter_wrap .title_newsletter>span{
+  text-align: left;
+  font-size: 20px;
+  margin-bottom: 50px;
+}
+
+.newsletter_wrap .list_newsletter{
+  position: absolute;
+  width: 86.458%;
+  margin: 0 auto;
+  margin-left: 0;
+  top: 300px;
+  left: 0;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.newsletter_wrap .news_1st,
+.newsletter_wrap .news_2nd,
+.newsletter_wrap .news_3rd{
+  position: absolute;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+
+.newsletter_wrap .news_2nd,
+.newsletter_wrap .news_3rd{
+  margin-top: 450px;
+}
+
+.newsletter_wrap .news_3rd{
+  margin-top: 840px;
+}
+
+.list_newsletter .news_1st>p,
+.list_newsletter .news_2nd>p,
+.list_newsletter .news_3rd>p{
+  position: relative;
+  width: 100%;
+  font-size: 18px;
+  font-weight: bold;
+  color: #450069;
+  padding: 0;
+  margin: 40px 0px 10px 50px;
+}
+
+.newsletter_wrap .list_newsletter .news_1st>span,
+.newsletter_wrap .list_newsletter .news_2nd>span,
+.newsletter_wrap .list_newsletter .news_3rd>span{
+  display: inline-block;
+  font-size: 18px;
+  color: #333;
+  margin: 0px 0px 20px 50px;
+}
+
+.newsletter_wrap .list_newsletter .news_1st .news_image_1st{
+  display: inline-block;
+  background: url(../img/notice1.png) no-repeat center/cover;
+  width: 100%;
+  height: 100px;
+}
+.newsletter_wrap .list_newsletter .news_2nd .news_image_2nd{
+  display: inline-block;
+  background: url(../img/notice2.png) no-repeat center/cover;
+  width: 100%;
+  height: 100px;
+}
+.newsletter_wrap .list_newsletter .news_3rd .news_image_3rd{
+  display: inline-block;
+  background: url(../img/notice3.png) no-repeat center/cover;
+  width: 100%;
+  height: 100px;
+}
+
+.newsletter_wrap .list_newsletter .news_1st>p::before{
+  position: absolute;
+  content: '골프';
+  width: 40px;
+  height: 18px;
+  top: 0;
+  left: -50px;
+  background-color: #450069;
+  color: #fff;
+  font-weight: 200;
+  text-align: center;
+  padding: 2px;
+  font-size: 16px;
+}
+
+.newsletter_wrap .list_newsletter .news_2nd>p::before{
+  position: absolute;
+  content: '호텔&콘도';
+  width: 40px;
+  height: 36px;
+  top: 0;
+  left: -50px;
+  background-color: #450069;
+  color: #fff;
+  font-weight: 200;
+  text-align: center;
+  padding: 2px;
+  font-size: 16px;
+}
+
+.newsletter_wrap .list_newsletter .news_3rd>p::before{
+  position: absolute;
+  content: '스키';
+  width: 40px;
+  height: 18px;
+  top: 0;
+  left: -50px;
+  background-color: #450069;
+  color: #fff;
+  font-weight: 200;
+  text-align: center;
+  padding: 2px;
+  font-size: 16px;
+}
+
+.newsletter_wrap .newsletter_bg{
+  position: absolute;
+  display: inline-block;
+  width: 13.542%;
+  height: 817px;
+  right: 0;
+  top: 0;
+  background: url(../img/newspaper.png) no-repeat center/cover;
+  z-index: -1;
+}
+
+.newsletter_wrap .newsletter_bg::after{
+  position: absolute;
+  content: '';
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.5);
+}
+
+.newsletter_wrap .title_newsletter a.button1{display: none;}
+.newsletter_wrap a.button1{display: none;}
+
+/* ------------------------------ */
+
+.shortcut_wrap{
+  width: 100%;
+  height: 272px;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.shortcut_wrap .h1_telephone{
+  position: relative;
+  width: 100%;
+  background: #fff;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.shortcut_wrap .h1_telephone::before{
+  display: none;
+}
+
+.shortcut_wrap .h1_telephone::after{
+  display: none;
+}
+
+.shortcut_wrap .h1_telephone:hover{
+  background-color: transparent;
+}
+
+.shortcut_wrap h3{
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 120%;
+  margin-bottom: 7px;
+  color: #333;
+}
+
+.shortcut_wrap p{
+  font-size: 18px;
+  line-height: 120%;
+  margin-bottom: 13px;
+  color: #333;
+}
+
+.shortcut_wrap span{
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 120%;
+  color: #450069;
+}
+
+.shortcut_wrap .h1_sns{
+  width: 100%;
+  height: 136px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-left: 1px solid #333;
+}
+
+.shortcut_wrap .h1_sns .list_sns a i{
+  padding: 0px 2px;
+  font-size: 24px;
+  color: #450069;
+  transition: 0.3s;
+}
+.shortcut_wrap .h1_sns .list_sns>i{margin-right: 20px;}
+.shortcut_wrap .h1_sns .list_sns>i:last-child{margin-right: 0;}
+.shortcut_wrap .h1_sns .list_sns a i:hover{color:#f5c518;}
+
+/* ------------------------------- */
+
+
+footer .footer_wrap{
+  width: 86.458%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+footer a.logo{
+  display: inline-block;
+  background: url(../img/highone_logo2.svg) no-repeat top/cover;
+  width: 212px;
+  height: 82px;
+  margin-bottom: 50px;
+}
+
+footer .footer_wrap .list_sns a{
+  padding: 0px 10px;
+  font-size: 32px;
+  color: #fff;
+  margin-bottom: 50px;}
+footer .footer_wrap .list_sns a{transition: 0.3s;}
+footer .footer_wrap .list_sns a:hover i{color: #f5c518}
+
+footer div.footer_hr:nth-of-type(2){display:block;}
+
+footer .foot_sitemap{
+  width: 100%;
+  margin: 50px 0px;
+  font-size: 16px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+footer .foot_sitemap div{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+footer .foot_sitemap a{
+  width: 330px;
+  margin-bottom: 10px;
+  color: #fff;
+  font-size: 14px;
+}
+
+
+footer .foot_sitemap .sitemap_1 a:nth-child(4),
+footer .foot_sitemap .sitemap_1 a:nth-child(5){color: #f5c518;}
+footer .foot_sitemap a:last-child{margin-bottom: 0;}
+
+footer .family_sitemap{width: 40%; height: 44px;}
+footer .family_sitemap input{width: 90%;}
+
+footer .footer_address{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: end;
+}
+
+.address_2 span:first-child{margin-top: 10px;}
+footer .footer_address span:last-child{margin-bottom: 0;}
+footer input{top: -30px;}
+
+p.copyright{font-size: 16px;}
+
+
+}
+
+/* -----------------------------------------------------------------------------------------------------1024 */
+
+@media (min-width: 1024px) {
+
+
+header{width: 100%; margin: 0 auto;}
+
+header .container_wrap{
+  background: linear-gradient(to bottom, rgba(17,17,17,0.5),rgba(17,17,17,0));
+  width: 100%;
+  height: 80px;
+  box-shadow: none;
+}
+
+header .container_wrap h1.logo{
+  position: fixed;
+  background: url(../img/highone_logo.svg) no-repeat center / cover;
+  background-color: transparent;
+  margin: 0px 4.833%;
+  width: 140px;
+  height: 50px;
+  left: 0;
+}
+header .container_wrap .menu{
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 50px;
+  left: 0;
+}
+
+header .container_wrap .menu .menu_button{display: none;}
+
+header .container_wrap .menu nav{
+  width: 100%;
+  margin: 0 auto;
+  text-align: right;
+}
+
+header .container_wrap .menu nav .gnb{
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  top: 15px;
+}
+
+header .container_wrap .menu nav .gnb li{
+  height: 50px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+header .container_wrap .menu nav .gnb li a.gnb_link{color: #fff;}
+a.gnb_link:last-child{margin-right: 61px;}
+a.gnb_link:hover{color: #450069;}
+
+.main_wrap .visual_wrap .title_visual{
+  top: 420px;
+  color: #fff;
+  text-shadow: 0px 2px 4px rgba(17,17,17,0.5);
+}
+
+.main_wrap .visual_wrap .main_booking{
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top: 7px solid #450069;
+  border-radius: 0px;
+  width: 90.234%;
+  padding-right: 25%;
+  background-color: #fff;
+  z-index: 11;
+  box-shadow: 0px 0px 4px rgba(17,17,17,0.5);
+}
+
+.main_wrap .visual_wrap .main_booking .booking_wrap{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  height: 130px;
+  padding: 20px 28px;
+}
+
+.visual_slide_wrap .visual_slide .visual_image:nth-child(1),
+.visual_slide_wrap .visual_slide .visual_image:nth-child(2),
+.visual_slide_wrap .visual_slide .visual_image:nth-child(3){
+  height: 820px;
+}
+
+.visual_slide_wrap .swiper-pagination.swiper-pagination-progressbar{
+  position: absolute;
+  top: 813px;
+  z-index: 99;
+}
+
+.booking_place,
+.booking_checkin,
+.booking_checkout {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 4px 0;
+}
+
+.booking_place::after,
+.booking_checkin::after {
+  content: '';
+  position: absolute;
+  right: -15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 60%;
+  background: #ddd;
+}
+
+.booking_checkin,
+.booking_checkout {
+  padding-left: 28px;
+}
+
+.booking_wrap label {
+  font-size: 18px;
+  font-weight: 700;
+  color: #450069;
+  margin: 0;
+  line-height: 1;
+}
+
+.booking_place p,
+.booking_place input[type="text"],
+.booking_checkin input[type="date"],
+.booking_checkout input[type="date"] {
+  font-size: 14px;
+  color: #333;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.booking_place label.ex_input{display:none;}
+
+.shortcut_button .short_book{
+  position: absolute;
+  top: -82.5px;
+  left: 72.5%;
+  width: 25%;
+}
+
+.shortcut_button .short_check{display: none;}
+
+.rooms_slide_wrap .swiper-pagination.swiper-pagination-progressbar{
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  top: 105%;
+  z-index: 99;
+  margin-bottom: 50px;
+  display: inline-block;
+}
+
+/*  */
+
+.convenience_wrap ul.tab_button.twodepth{
+  display: grid;
+  width: calc(51.757%);
+  transform: translateX(calc(41.113% - 50px + 24px));
+  height: 100%;
+  margin: 0 auto;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: minmax(50px, auto);
+  text-align: center;
+  align-items: center;
+  border: 2px solid #450069;
+  background-color: #450069;
+  border-radius: 5px;
+  column-gap: 2px;
+  font-size: 18px;
+}
+
+.convenience_container{width: 100%; height: 600px;}
+.convenience_container{display: none;}
+.convenience_container.active{display: block;}
+
+.convenience_container .convenience_div::after{
+  top: -105px;
+  left: -30px;
+  width: 35.742%;
+  height: 597px;
+}
+
+.convenience_container .convenience_div .grandtable_wrap{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 36.230%;
+  height: 597px;
+  margin-top: 0;
+  transform: translateY(-95px);
+  justify-content: center;
+  align-content: center;
+}
+
+.convenience_container .convenience_div .grandtable_wrap .gt_image{
+  width: 100%;
+  height: 597px;
+}
+
+.convenience_wrap .convenience_container{
+  width: 90.234%;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.convenience_wrap .convenience_container .title_convenience{
+  position: absolute;
+  width: calc(100% - 43.457%);
+  left: 43.457%;
+  top: 15px;
+  text-align: left;
+}
+
+.convenience_wrap .convenience_container .title_convenience p{
+  text-align: left;
+  font-size: 24px;
+  line-height: 120%;
+  color: #450069;
+}
+
+.convenience_wrap .convenience_container .title_convenience h3{
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 120%;
+  width: 250px;
+  border-bottom: 3px dashed #450069;
+  margin-bottom: 30px;
+}
+
+.convenience_container .info_convenience{
+  position: absolute;
+  width: calc(100% - 43.457%);
+  left: 43.457%;
+  top: 50px;
+  text-align: left;
+}
+
+.convenience_container .info_convenience p{
+  width: 100%;
+  font-size: 18px;
+  line-height: 150%;
+  margin-top: 70px;
+  margin-bottom: 70px;
+}
+
+.convenience_container .info_convenience .gt_convenience{
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content:space-between;
+  align-items: center;
+}
+
+.convenience_container .info_convenience .gt_convenience .gt_img1{
+  background: url(../img/dish1.png) no-repeat center/cover;
+  width: 33.334%;
+  height: 132px;
+}
+
+.convenience_container .info_convenience .gt_convenience .gt_img2{
+  background: url(../img/dish2.png) no-repeat center/cover;
+  width: 33.333%;
+  height: 132px;
+}
+
+.convenience_container .info_convenience .gt_convenience .gt_img3{
+  background: url(../img/dish3.png) no-repeat center/cover;
+  width: 33.333%;
+  height: 132px;
+}
+
+.convenience_container .info_convenience .uj_convenience{
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content:space-between;
+  align-items: center;
+  margin-top: -10px;
+}
+
+.convenience_container .convenience_div .uj_wrap{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 36.230%;
+  height: 597px;
+  margin-top: 0;
+  transform: translateY(-95px);
+}
+
+.convenience_container .convenience_div .uj_wrap .uj_image{
+  width: 100%;
+  height: 597px;
+}
+
+.convenience_container .uj_convenience .uj_img1{
+  background: url(../img/unamjeong.jpg) no-repeat center/cover;
+  width: 33.333%;
+  height: 132px;
+}
+
+.convenience_container .uj_convenience .uj_img2{
+  background: url(../img/unamjeong2.jpg) no-repeat center/cover;
+  width: 33.333%;
+  height: 132px;
+}
+
+.convenience_container .uj_convenience .uj_img3{
+  background: url(../img/unamjeong3.jpg) no-repeat bottom/cover;
+  width: 33.333%;
+  height: 132px;
+}
+
+.convenience_container a.gt_button{
+  width: 320px;
+  height: 60px;
+  transform: translate(75%, -170%);
+  font-size: 18px;
+}
+
+.convenience_container a.uj_button{
+  width: 320px;
+  height: 60px;
+  transform: translate(75%, -170%);
+  font-size: 18px;
+}
+
+/*  */
+
+.event_wrap .event_list{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  width: 90.234%;
+  height: 460px;
+  margin: 0 auto;
+  gap: 24px;
+}
+
+/*  */
+
+.convention_wrap .grandhall1{
+  margin-bottom: 150px;
+  width: 100%;
+  height: 600px;
+}
+
+.convention_wrap .grandhall2{
+  margin-bottom: 150px;
+  width: 90.234%;
+  display: flex;
+  flex-direction: row-reverse;
+  height: 600px;
+}
+
+.convention_wrap .grandhall1 .highgrandhotel{
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: calc(36.230% + 13.542%);
+  height: 600px;
+}
+
+.convention_wrap .grandhall2 .highpallace{
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: calc(36.230% + 13.542%);
+  height: 600px;
+  overflow: hidden;
+}
+
+.convention_wrap .grandhall1 .highgrandhotel .title_convention_2,
+.convention_wrap .grandhall2 .highpallace .title_convention_2{
+  margin-left: 8.5%;
+}
+
+.convention_wrap .grandhall1 .grandhall_1st_image{
+  background: url(../img/grandhall1.png) no-repeat center/cover;
+  width: 82.222%;
+  margin-left: -36.2306%;
+  height: 600px;
+  border: none;
+}
+
+.convention_wrap .grandhall2 .grandhall_2nd_image{
+  background: url(../img/grandhall2.png) no-repeat center/cover;
+  width: 82.222%;
+  margin-right: -36.230%;
+  height: 600px;
+  border: none;
+}
+
+.convention_wrap .grandhall1 .info_convention p,
+.convention_wrap .grandhall2 .info_convention p{
+  margin-top: -100px;
+  font-size: 18px;
+  line-height: 150%;
+  text-align: left;
+}
+
+/* */
+
+.newsletter_wrap{
+  width: 100%;
+  height: 1030px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+.newsletter_wrap .title_newsletter{
+  position: absolute;
+  width: calc(100% - 36% - 9.766%);
+  left: calc(50% - 9.766%);
+  top: 0;
+  align-items: center;
+}
+
+.newsletter_wrap .title_newsletter>p {
+  font-size: 24px;
+  line-height: 120%;
+  color: #450069;
+  text-align: left;
+  margin-top: 120px;
+  padding: 0;
+}
+
+.newsletter_wrap .list_newsletter{
+  display: flex;
+  flex-direction: row-reverse;
+  width: 100%;
+}
+
+.newsletter_wrap .list_newsletter .news_1st .news_image_1st,
+.newsletter_wrap .list_newsletter .news_2nd .news_image_2nd,
+.newsletter_wrap .list_newsletter .news_3rd .news_image_3rd{
+  background: none;
+}
+
+.newsletter_wrap .list_newsletter .news_1st{
+  display: flex;
+  flex-direction: column;
+  background: url(../img/notice1.png) no-repeat center/cover;
+  width: 213px;
+  height: 154px;
+  margin-top: 150px;
+}
+.newsletter_wrap .list_newsletter .news_2nd{
+  display: flex;
+  flex-direction: column;
+  background: url(../img/notice2.png) no-repeat center/cover;
+  width: 213px;
+  height: 154px;
+  margin-top: calc(150px + 308px + 40px);
+}
+.newsletter_wrap .list_newsletter .news_3rd{
+  display: flex;
+  flex-direction: column;
+  background: url(../img/notice3.png) no-repeat center/cover;
+  width: 213px;
+  height: 154px;
+  margin-top: calc(150px + 616px + 80px);
+}
+
+.newsletter_wrap .list_newsletter .news_1st::before{
+  position: absolute;
+  content: '골프';
+  width: 40px;
+  height: 18px;
+  top: 0;
+  left: 0;
+  background-color: #450069;
+  color: #fff;
+  font-weight: 200;
+  text-align: center;
+  padding: 2px;
+  font-size: 16px;
+}
+
+.newsletter_wrap .list_newsletter .news_2nd::before{
+  position: absolute;
+  content: '호텔&콘도';
+  width: 40px;
+  height: 36px;
+  top: 0;
+  left: 0;
+  background-color: #450069;
+  color: #fff;
+  font-weight: 200;
+  text-align: center;
+  padding: 2px;
+  font-size: 16px;
+}
+
+.newsletter_wrap .list_newsletter .news_3rd::before{
+  position: absolute;
+  content: '스키';
+  width: 40px;
+  height: 18px;
+  top: 0;
+  left: 0;
+  background-color: #450069;
+  color: #fff;
+  font-weight: 200;
+  text-align: center;
+  padding: 2px;
+  font-size: 16px;
+}
+
+.newsletter_wrap .list_newsletter .news_1st>p,
+.newsletter_wrap .list_newsletter .news_2nd>p,
+.newsletter_wrap .list_newsletter .news_3rd>p{
+  position: absolute;
+  width: 100%;
+  left: 186px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #450069;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.newsletter_wrap .list_newsletter .news_1st>span,
+.newsletter_wrap .list_newsletter .news_2nd>span,
+.newsletter_wrap .list_newsletter .news_3rd>span{
+  position: absolute;
+  left: 236px;
+  top: 24px;
+  width: 150%;
+  display: inline-block;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 120%;
+  color: #333;
+  margin: 0;
+}
+
+.newsletter_wrap .list_newsletter .news_1st>p::before{display: none;}
+.newsletter_wrap .list_newsletter .news_2nd>p::before{display: none;}
+.newsletter_wrap .list_newsletter .news_3rd>p::before{display: none;}
+
+.newsletter_wrap .newsletter_bg{
+  position: absolute;
+  display: inline-block;
+  width: 36%;
+  height: 1030px;
+  left: 0;
+  top: 0;
+  background: url(../img/newspaper.png) no-repeat center/cover;
+  z-index: -1;
+}
+
+.newsletter_wrap .newsletter_bg::after{
+  position: absolute;
+  content: '';
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(17, 17, 17, 0.5));
+}
+
+.newsletter_wrap .list_newsletter a.button1{
+  position: absolute;
+  display: inline-block;
+  top: 0;
+  left: calc(100% - 36% - 9.766%);
+  transform: translateY(500px);
+  width: 292px;
+  height: 50px;
+  text-align: center;
+  padding-top: 12.5px;
+}
+
+.newsletter_wrap .list_newsletter a.button1>i{font-size: 18px;}
+
+/*  */
+
+.shortcut_wrap{
+  width: 90.234%;
+  height: 272px;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  margin-bottom: 100px;
+}
+
+.shortcut_wrap .h1_telephone{
+  width: 33%;
+}
+.shortcut_wrap .h1_sns{
+  width: 33%;
+  border-right: 1px solid #333;
+}
+.shortcut_wrap .h1_weather{
+  display: inline-block;
+  width: 33%;
+}
+
+footer a.logo{
+  margin-bottom: 80px;
+}
+
+footer .footer_wrap .list_sns{
+  margin-bottom: 50px;
+}
+
+footer .footer_wrap{width: 90.234%;}
+footer div.footer_hr{width: 90.234%}
+
+footer address{font-size: 16px;}
+
+footer .foot_sitemap{
+  width: 90.234%;
+  margin: 50px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+footer .foot_sitemap div{
+  width: 90.234%;
+  display: flex;
+  text-align: center;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+footer .foot_sitemap div a{font-size: 16px;}
+footer .foot_sitemap a:last-child{margin-bottom: 10px;}
+footer .foot_sitemap .sitemap_1 a:nth-child(5){width: 100%;}
+
+footer .foot_sitemap_1 a,
+footer .foot_sitemap_2 a{
+  width: 75.292%;
+  text-align: center;
+  word-break: keep-all;
+  margin-bottom: 0;
+}
+
+footer .footer_address{width: 75.292%;}
+footer address{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.address_2 span:first-child{margin-top: 0;}
+
+footer input{
+  top: -30px;
+  margin-top: 20px;
+  transform: translateX(265px);
+  width: 292px;
+  height: 40px;
+}
+}
+
+/* -----------------------------------------------------------------------------------------------------1440 */
+
+@media (min-width: 1440px) {
+
+.main_wrap{position: relative; width: 100%;}
+
+.main_wrap .visual_wrap{width: 82.222%;}
+
+.main_wrap .visual_wrap .title_visual{
+  position: absolute;
+  width: 100%;
+  height: 60px;
+  left: 0;
+  top: 300px;
+  color: #fff;
+  text-align: center;
+  text-shadow: 0px 2px 4px rgba(17,17,17,0.5);
+  z-index: 11;
+}
+
+.visual_slide_wrap .visual_slide .visual_image:nth-child(1),
+.visual_slide_wrap .visual_slide .visual_image:nth-child(2),
+.visual_slide_wrap .visual_slide .visual_image:nth-child(3){
+  height: 900px;
+}
+
+.visual_slide_wrap .swiper-pagination.swiper-pagination-progressbar{
+  position: absolute;
+  top: 893px;
+  z-index: 99;
+}
+
+.main_wrap .visual_wrap .main_booking{
+  position: absolute;
+  bottom: -37px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top: 7px solid #450069;
+  border-radius: 0px;
+  width: 72.5%;
+  padding-right: 22.5%;
+  background-color: #fff;
+  z-index: 11;
+  box-shadow: 0px 0px 4px rgba(17,17,17,0.5);
+}
+
+.main_wrap .visual_wrap .main_booking .booking_wrap{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  height: 150px;
+  padding: 20px 28px;
+}
+
+.booking_place::after,
+.booking_checkin::after {
+  content: '';
+  position: absolute;
+  right: -15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 80%;
+  background: #ddd;
+}
+
+.shortcut_button {top: 130px;}
+.shortcut_button div a {
+  width: 100%;
+  height: 60px;
+  margin: 0 auto;
+  padding: 0;
+  border: 1px solid #450069;
+  overflow: hidden;
+}
+
+.booking_wrap label {
+  font-size: 20px;
+  font-weight: 700;
+  color: #450069;
+  margin: 0;
+  line-height: 1;
+}
+
+.booking_place p, .booking_place input[type="text"],
+.booking_checkin input[type="date"],
+.booking_checkout input[type="date"] {
+  font-size: 18px;
+}
+
+/* */
+
+.rooms_slide_wrap {
+    margin-bottom: 200px;
+}
+
+.rooms_slide_wrap .swiper-pagination.swiper-pagination-progressbar{
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 72.5%;
+  height: 5px;
+  top: calc(123% + 124px);
+  z-index: 99;
+  margin: 0 auto;
+  margin-bottom: 80px;
+  display: inline-block;
+}
+
+.rooms_slide_wrap .title_rooms_slide{
+  padding-top: 200px;
+}
+
+.rooms_slide_wrap .all_rooms_slide .rooms_image .room_slide_info{
+  height: 600px;
+}
+
+.rooms_slide_wrap .all_rooms_slide .rooms_slide .rooms_image {
+  width: 400px;
+  height: 600px;
+}
+
+.rooms_slide_wrap a.button1 {
+ margin: 0 auto;
+ margin-top: calc(235px + 80px);
+ width: 320px;
+ height: 60px;
+ font-size: 18px;
+}
+
+.convenience_container{width: 72.5%;}
+
+.convenience_container .convenience_div::after{
+  top: -221px;
+  left: -262px;
+  width: 49.444%;
+  height: 976px;
+}
+
+.convenience_wrap{margin-top: 320px;}
+
+.convenience_wrap ul.tab_button.twodepth{
+  display: grid;
+  width: calc(43.457% - 50px);
+  transform: translateX(calc(69.628% - 262px + 50px));
+  height: 100%;
+  margin: 0 auto;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: minmax(50px, auto);
+  text-align: center;
+  align-items: center;
+  border: 2px solid #450069;
+  background-color: #450069;
+  border-radius: 5px;
+  column-gap: 2px;
+  font-size: 18px;
+}
+
+.convenience_container .convenience_div .grandtable_wrap{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 39.305%;
+  height: 736px;
+  margin-top: -10px;
+  justify-content: center;
+  align-content: center;
+  margin-right: 142px;
+}
+
+.convenience_container .convenience_div .grandtable_wrap .gt_image{
+  width: 100%;
+  height: 736px;
+  margin-top: 0;
+}
+
+.convenience_container .convenience_div .uj_wrap{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 39.305%;
+  height: 736px;
+  margin-top: -10px;
+  justify-content: center;
+  align-content: center;
+  margin-right: 142px;
+}
+
+.convenience_wrap .convenience_container{
+  width: 72.5%;
+  height: 736px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.convenience_wrap .convenience_container .title_convenience {
+  position: absolute;
+  width: calc(57.5% - 25px);
+  left: calc(43.457% + 10px);
+  top: 120px;
+  text-align: left;
+}
+
+.convenience_container .info_convenience{
+  position: absolute;
+  width: calc(57.5% - 25px);
+  left: calc(43.457% + 10px);
+  top: 170px;
+  text-align: left;
+  word-break: keep-all;
+}
+
+.convenience_container .convenience_div .uj_wrap .uj_image{
+  width: 100%;
+  height: 736px;
+  margin-top: 0;
+}
+
+.convenience_container a.gt_button{
+  width: 320px;
+  height: 60px;
+  transform: translate(27.5%, -180%);
+  font-size: 18px;
+}
+
+.convenience_container a.uj_button {
+  position: absolute;
+  width: 320px;
+  height: 60px;
+  left: 0;
+  bottom: 0;
+  transform: translate(176.5%, -180%);
+  font-size: 18px;
+}
+
+section.event_wrap{margin: 200px 0px;}
+
+.event_wrap .event_list{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  width: 72.5%;
+  height: 460px;
+  margin: 0 auto;
+  gap: 24px;
+}
+
+.event_wrap .event_list .event_box{
+  width: 100%;
+  height: 400px;
+  margin-top: 20px;
+  background-color: #fff;
+}
+
+.event_wrap .event_list .event_3rd{display: block;}
+
+.event_wrap .event_list .event_3rd .event_3rd_image{
+  background: url(../img/golf.jpg) no-repeat center/cover;
+  width: 100%;
+  height: 240px;
+  margin-bottom: 30px;
+}
+
+.event_wrap .event_list .event_box h3{font-size: 24px;}
+.event_wrap .event_list .event_box p{font-size: 18px;}
+.event_wrap .event_list .event_box span{font-size: 18px;}
+
+section.convention_wrap{
+  padding: 0;
+}
+
+.convention_wrap .grandhall1{
+  width: 100%;
+  height: 750px;
+  margin: 0;
+  padding: 0;
+}
+
+.convention_wrap .grandhall2{
+  width: 100%;
+  display: flex;
+  flex-direction: row-reverse;
+  height: 750px;
+  margin: 0;
+  padding: 0;
+}
+
+.convention_wrap .grandhall1 .title_convention_2,
+.convention_wrap .grandhall2 .title_convention_2{
+  margin-left: 0;
+}
+
+.convention_wrap .grandhall1 .highgrandhotel{
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  justify-content: space-evenly;
+  transform: translateX(-20%);
+  align-items: flex-start;
+  width: calc(57.5% - 13.75%);
+  height: 750px;
+}
+
+.convention_wrap .grandhall2 .highpallace{
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  width: calc(57.5% - 13.75%);
+  transform: translateX(27.5%);
+  height: 750px;
+}
+
+.convention_wrap .grandhall1 .grandhall_1st_image{
+  background: url(../img/grandhall1.png) no-repeat center/cover;
+  width: calc(43.229%);
+  height: 750px;
+  border: none;
+  left: 0;
+  margin: 0;
+}
+
+.convention_wrap .grandhall2 .grandhall_2nd_image{
+  background: url(../img/grandhall2.png) no-repeat center/cover;
+  width: calc(43.229%);
+  right: 0;
+  margin: 0;
+  height: 750px;
+  border: none;
+}
+
+.convention_wrap a.button2, .convention_wrap a.button2{
+  margin: 0 auto;
+  margin-top: 30px;
+  width: 330px;
+  height: 60px;
+}
+
+.newsletter_wrap .newsletter_bg{
+  position: absolute;
+  display: inline-block;
+  width: 50.625%;
+  height: 1030px;
+  left: 0;
+  top: 0;
+  background: url(../img/newspaper.png) no-repeat center/cover;
+  z-index: -1;
+}
+
+.newsletter_wrap .title_newsletter{
+  position: absolute;
+  width: 50.625%;
+  left: 0;
+  top: 0;
+  text-align: left;
+  align-items: center;
+}
+
+.newsletter_wrap .list_newsletter{
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-evenly;
+  width: calc(100% - 50.625%);
+  transform: translate(calc(50.625% + 91px));
+}
+
+.newsletter_wrap .list_newsletter .news_1st{
+  display: flex;
+  flex-direction: column;
+  background: url(../img/notice1.png) no-repeat center/cover;
+  width: 213px;
+  height: 154px;
+  margin-top: 150px;
+}
+
+.newsletter_wrap .list_newsletter .news_2nd{
+  display: flex;
+  flex-direction: column;
+  background: url(../img/notice2.png) no-repeat center/cover;
+  width: 213px;
+  height: 154px;
+  margin-top: calc(150px + 308px + 50px);
+}
+
+.newsletter_wrap .list_newsletter .news_3rd{
+  display: flex;
+  flex-direction: column;
+  background: url(../img/notice3.png) no-repeat center/cover;
+  width: 213px;
+  height: 154px;
+  margin-top: calc(150px + 616px + 100px);
+}
+
+.newsletter_wrap .title_newsletter a.button1{
+  position: absolute;
+  display: inline-block;
+  top: 0;
+  transform: translate(-1.5%, 250px);
+  width: 292px;
+  height: 50px;
+  text-align: center;
+  font-size: 18px;
+  padding-top: 7.5px;
+}
+.newsletter_wrap .list_newsletter a.button1{display: none;}
+
+footer{
+  width: 100%;
+  padding-top: 120px;
+}
+
+footer .footer_upper{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+footer .footer_hr{width: 72.5%;}
+
+footer .foot_sitemap {width: 72.5%;}
+
+footer .foot_sitemap .sitemap_1, footer .foot_sitemap .sitemap_2{
+  width: 72.5%;
+  display: flex;
+  text-align: center;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+footer .footer_address{width: 72.5%;}
+
+footer .foot_sitemap a{width: 250px;}
+footer .foot_sitemap .sitemap_1 a:nth-child(4){width: 280px;}
+
+footer input{
+  top: -30px;
+  margin-top: 20px;
+  transform: translateX(430px);
+  width: 292px;
+  height: 40px;
+}
+
+
+}
