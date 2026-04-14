@@ -103,7 +103,11 @@ table{border-collapse: collapse;}
 }
 
 html:root {
-    --swiper-theme-color: #450069;}
+		--swiper-theme-color: #f5c518;
+		--swiper-pagination-color: #450069;
+		--swiper-pagination-bullet-width: 12px;
+		--swiper-pagination-bullet-height: 12px;
+	}
 
 /* +-+-+-+-+-+-+-+-+-+-+ */
 

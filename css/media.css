@@ -249,7 +249,9 @@ input[type="date"] {
 
 .visual_slide_wrap .visual_slide .visual_image:nth-child(1),
 .visual_slide_wrap .visual_slide .visual_image:nth-child(2),
-.visual_slide_wrap .visual_slide .visual_image:nth-child(3){
+.visual_slide_wrap .visual_slide .visual_image:nth-child(3),
+.visual_slide_wrap .visual_slide .visual_image:nth-child(4),
+.visual_slide_wrap .visual_slide .visual_image:nth-child(5){
   height: 870px;
 }
 
@@ -638,7 +640,7 @@ input[type="date"] {
 }
 
 .convention_wrap .grandhall2 .grandhall_2nd_image{
-  background: url(../img/grandhall2.png) no-repeat center/cover;
+  background: url(../img/grandhall2.jpg) no-repeat center/cover;
   width: 33.593%;
   height: 458px;
   border: none;
@@ -687,7 +689,7 @@ input[type="date"] {
   text-align: left;
 }
 
-.convention_wrap a.button2, .convention_wrap a.button2{
+.convention_wrap .plus_convention a.button2{
   margin: 0 auto;
   margin-top: 30px;
   width: 50%;
@@ -894,14 +896,13 @@ input[type="date"] {
   z-index: -1;
 }
 
-.newsletter_wrap .newsletter_bg::after{
-  position: absolute;
+.newsletter_wrap .newsletter_bg::after {
   content: '';
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(255,255,255,0.5);
+  position: absolute;
+  background: white;
+  z-index: -1;
+  inset: 0;
+  opacity: 0.4;
 }
 
 .newsletter_wrap .title_newsletter a.button1{display: none;}
@@ -1153,7 +1154,9 @@ a.gnb_link:hover{color: #450069;}
 
 .visual_slide_wrap .visual_slide .visual_image:nth-child(1),
 .visual_slide_wrap .visual_slide .visual_image:nth-child(2),
-.visual_slide_wrap .visual_slide .visual_image:nth-child(3){
+.visual_slide_wrap .visual_slide .visual_image:nth-child(3),
+.visual_slide_wrap .visual_slide .visual_image:nth-child(4),
+.visual_slide_wrap .visual_slide .visual_image:nth-child(5){
   height: 820px;
 }
 
@@ -1405,9 +1408,12 @@ a.gnb_link:hover{color: #450069;}
 }
 
 .convenience_container a.uj_button{
+  position: absolute;
   width: 320px;
   height: 60px;
-  transform: translate(75%, -170%);
+  left: 0;
+  bottom: 0;
+  transform: translate(193%, -170%);
   font-size: 18px;
 }
 
@@ -1476,7 +1482,7 @@ a.gnb_link:hover{color: #450069;}
 }
 
 .convention_wrap .grandhall2 .grandhall_2nd_image{
-  background: url(../img/grandhall2.png) no-repeat center/cover;
+  background: url(../img/grandhall2.jpg) no-repeat center/cover;
   width: 82.222%;
   margin-right: -36.230%;
   height: 600px;
@@ -1778,7 +1784,9 @@ footer input{
 
 .visual_slide_wrap .visual_slide .visual_image:nth-child(1),
 .visual_slide_wrap .visual_slide .visual_image:nth-child(2),
-.visual_slide_wrap .visual_slide .visual_image:nth-child(3){
+.visual_slide_wrap .visual_slide .visual_image:nth-child(3),
+.visual_slide_wrap .visual_slide .visual_image:nth-child(4),
+.visual_slide_wrap .visual_slide .visual_image:nth-child(5){
   height: 900px;
 }
 
@@ -2084,7 +2092,7 @@ section.convention_wrap{
 }
 
 .convention_wrap .grandhall2 .grandhall_2nd_image{
-  background: url(../img/grandhall2.png) no-repeat center/cover;
+  background: url(../img/grandhall2.jpg) no-repeat center/cover;
   width: calc(43.229%);
   right: 0;
   margin: 0;
@@ -2092,12 +2100,19 @@ section.convention_wrap{
   border: none;
 }
 
-.convention_wrap a.button2, .convention_wrap a.button2{
+.convention_wrap .plus_convention a.button2{
+  display: inline-block;
   margin: 0 auto;
   margin-top: 30px;
+  padding: 0;
   width: 330px;
   height: 60px;
+  font-size: 18px;
+  text-align: center;
+  padding-top: 12.5px;
 }
+
+.convention_wrap .plus_convention a.button2>i{padding-top: 25px;}
 
 .newsletter_wrap .newsletter_bg{
   position: absolute;
@@ -2106,8 +2121,17 @@ section.convention_wrap{
   height: 1030px;
   left: 0;
   top: 0;
-  background: url(../img/newspaper.png) no-repeat center/cover;
+  background: url(../img/newspaper.png) no-repeat center/cover rgba(255,255,255,0.18);
   z-index: -1;
+}
+
+.newsletter_wrap .newsletter_bg::after {
+  content: '';
+  position: absolute;
+  background: white;
+  z-index: -1;
+  inset: 0;
+  opacity: 0.4;
 }
 
 .newsletter_wrap .title_newsletter{
@@ -2173,10 +2197,10 @@ footer{
 }
 
 footer .footer_upper{
-  width: 100%;
+  width: 72.5%;
   display: flex;
   flex-direction: row;
-  justify-content: space-around;
+  justify-content: space-between;
   align-items: center;
 }
 
@@ -2192,6 +2216,7 @@ footer .foot_sitemap .sitemap_1, footer .foot_sitemap .sitemap_2{
   justify-content: center;
   align-items: center;
 }
+footer address .address_1, footer address .address_2{width: 400px;}
 
 footer .footer_address{width: 72.5%;}
 
@@ -2201,7 +2226,7 @@ footer .foot_sitemap .sitemap_1 a:nth-child(4){width: 280px;}
 footer input{
   top: -30px;
   margin-top: 20px;
-  transform: translateX(430px);
+  transform: translateX(320.5px);
   width: 292px;
   height: 40px;
 }

@@ -177,6 +177,18 @@ header .container_wrap .gnb.active{
   height: 640px;
 }
 
+.visual_slide_wrap .visual_slide .visual_image:nth-child(4){
+  background: url(../img/luxury_sweet.jpg) no-repeat center/cover;
+  width: 100%;
+  height: 640px;
+}
+
+.visual_slide_wrap .visual_slide .visual_image:nth-child(5){
+  background: url(../img/superiel_ondol.jpg) no-repeat center/cover;
+  width: 100%;
+  height: 640px;
+}
+
 .visual_slide_wrap .swiper-pagination.swiper-pagination-progressbar{
   position: absolute;
   width: 100%;
@@ -685,7 +697,7 @@ section.event_wrap{
 }
 
 .convention_wrap .grandhall2 .grandhall_2nd_image{
-  background: url(../img/grandhall2.png) no-repeat center/cover;
+  background: url(../img/grandhall2.jpg) no-repeat center/cover;
   width: 100%;
   height: 190px;
   border-top: 5px solid #333;
